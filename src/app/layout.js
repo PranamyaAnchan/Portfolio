@@ -8,7 +8,7 @@ const poppins = Poppins({
 
 export const metadata = {
   title: "K Pranamya Anchan",
-  description: "UI/UX Designer & Frontend Developer Portfolio",
+  description: "Passionate UI/UX Designer and Frontend Developer focused on creating clean, minimal and user-friendly digital experiences.",
   icons: {
     icon: "/icon.png",
   },
