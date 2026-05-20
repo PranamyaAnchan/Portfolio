@@ -21,6 +21,12 @@ export default function RootLayout({ children }) {
       lang="en"
       className="h-full antialiased"
     >
+    <head>
+        <meta
+          name="google-site-verification"
+          content="uYsRgFBIlQGm03skoy8rjCovr6nEJkqo2_jTW46DhTY"
+        />
+      </head>
       <body className={`${poppins.className} min-h-full flex flex-col`}>{children}</body>
     </html>
   );
