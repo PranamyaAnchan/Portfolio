@@ -59,17 +59,17 @@ export default function Experience() {
             </div>
 
             {/* Divider */}
-            <div className="border-t-2 border-dashed border-[#CCBBDB] my-4" />
+            {/* <div className="border-t-2 border-dashed border-[#CCBBDB] my-4" /> */}
 
             {/* Bullet points */}
-            <ul className="flex flex-col gap-2">
+            {/* <ul className="flex flex-col gap-2">
               {e.points.map((pt, j) => (
                 <li key={j} className="flex items-start gap-2">
                   <span className="text-[#CCBBDB] text-sm leading-5 shrink-0">—</span>
                   <span className="text-[#7A659F] text-sm leading-6">{pt}</span>
                 </li>
               ))}
-            </ul>
+            </ul> */}
           </div>
         ))}
       </div>
