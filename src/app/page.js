@@ -5,6 +5,8 @@ import Skills from "./components/skills";
 import Projects from "./components/projects";
 import Experience from "./components/experience";
 import Contact from "./components/contact";
+import Footer from "./components/footer";
+// import CaseStudy from "./components/casestudy";
 
 export default function Home() {
   return (
@@ -23,11 +25,17 @@ export default function Home() {
 
       <Divider />
 
+      {/* <section id="case study"><CaseStudy /></section>
+
+      <Divider /> */}
+      
       <section id="experience"><Experience /></section>
 
       <Divider />
 
       <section id="contact"><Contact /></section>
+
+      <Footer />
     </main>
   );
 }

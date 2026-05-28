@@ -7,6 +7,7 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   const navItems = ["home", "projects", "experience", "contact"];
+  // "case study", 
 
   // CLOSE MENU ON SCROLL
   useEffect(() => {
@@ -141,7 +142,7 @@ export default function Navbar() {
           <button
             key={item}
             onClick={() => scrollTo(item)}
-            className="relative text-[#3B2A57] font-medium tracking-wide group"
+            className="relative text-[#3B2A57] font-medium tracking-wide group cursor-pointer"
           >
             {item.toUpperCase()}
 
