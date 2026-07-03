@@ -4,6 +4,7 @@ export default function About() {
   const stats = [
     { value: "4+", label: "Projects Built" },
     { value: "1", label: "Internship" },
+    { value: "1", label: "Freelance Project" },
   ];
 
   return (
