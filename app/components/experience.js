@@ -14,6 +14,17 @@ const experiences = [
       'Improved UI behaviour for a stable and user-friendly enterprise experience.',
     ],
   },
+  {
+    role:    'UI/UX Designer',
+    company: 'MINDORIGIN Technologies Private Limited',
+    period:  'Jun 2026',
+    type:    'Freelance',
+    points: [
+      'Designed 5 UI/UX screens for the dashboard and reports module of a fintech stock trading application, collaborating with a Lead UI/UX Designer.',
+      'Created data visualization components including pie charts, graphs, and tables to present financial data in a clear, user-friendly format.',
+      'Built high-fidelity screens in Figma, maintaining consistency with existing design system and UI component library.',
+    ],
+  },
 ]
 
 export default function Experience() {
