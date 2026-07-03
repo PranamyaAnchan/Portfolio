@@ -34,11 +34,14 @@ export default function About() {
             </p>
             <p>
               From Figma wireframes to React components, I bridge the gap
-              between how something looks and how it works. My recent internship
-              at Hindustan Aeronautics Limited gave me hands-on experience
-              building enterprise-grade web applications — a perspective that
-              sharpened both my technical skills and my appreciation for
-              usability under constraints.
+              between how something looks and how it works. My internship at
+              Hindustan Aeronautics Limited gave me hands-on experience building
+              enterprise-grade web applications, while my freelance UI/UX design
+              work allowed me to collaborate directly with clients, transform
+              requirements into intuitive user experiences, and deliver design
+              solutions for real-world projects. These experiences sharpened
+              both my technical skills and my appreciation for usability under
+              real-world constraints.
             </p>
             <p>
               When I'm not pushing pixels, I'm exploring Mangalore's coastline
