@@ -5,6 +5,7 @@ export default function About() {
     { value: "4+", label: "Projects Built" },
     { value: "1", label: "Internship" },
     { value: "1", label: "Freelance Project" },
+    { value: "100+", label: "Screens Designed" },
   ];
 
   return (
@@ -85,6 +86,27 @@ export default function About() {
               </p>
             </div>
           ))}
+
+          {/* Current experience card spanning 2 cols */}
+          <div className="col-span-2 bg-white border border-[#ede9ff] rounded-2xl p-7 card-lift">
+            <div className="flex items-center gap-2 mb-3">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#7c5cfa] animate-pulse" />
+              <p className="font-mono text-xs text-[#7c5cfa] tracking-widest uppercase">
+                Current Role
+              </p>
+            </div>
+            <p className="font-display text-2xl font-light text-[#1a1a2e]">
+              Associate UI/UX Designer
+            </p>
+            <p className="font-body text-sm text-[#7c5cfa] mt-1">
+              Brandquake &nbsp;·&nbsp; Aug 2026 – Present
+            </p>
+            <p className="font-body text-sm text-[#1a1a2e]/60 leading-relaxed mt-3">
+              Designing back-office panels and websites for clients in wealth
+              management, IT staffing, dental care, and small retail brands,
+              working directly with clients and the development team.
+            </p>
+          </div>
 
           {/* Achievement card spanning 2 cols */}
           <div className="col-span-2 bg-[#ede9ff] rounded-2xl p-7 card-lift">

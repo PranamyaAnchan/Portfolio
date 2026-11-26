@@ -2,6 +2,29 @@
 
 const experiences = [
   {
+  role:    'Associate UI/UX Designer',
+  company: 'Brandquake',
+  period:  'Aug 2026 – Present',
+  type:    'Current Role',
+  points: [
+    'Designed 50+ screens for the back-office panel of a wealth management platform.',
+    'Designed the marketing website for a US-based IT staffing company (10+ screens); the designs are live.',
+    'Redesigning a dental clinic website, and designing for a dog spa, a home bakery, and a clothing brand.',
+    'Work directly with clients and coordinate with the development team to take designs from brief to build.',
+  ],
+},
+  {
+    role:    'UI/UX Designer',
+    company: 'MINDORIGIN Technologies Private Limited',
+    period:  'Jun 2026',
+    type:    'Freelance',
+    points: [
+      'Designed 5 UI/UX screens for the dashboard and reports module of a fintech stock trading application, collaborating with a Lead UI/UX Designer.',
+      'Created data visualization components including pie charts, graphs, and tables to present financial data in a clear, user-friendly format.',
+      'Built high-fidelity screens in Figma, maintaining consistency with existing design system and UI component library.',
+    ],
+  },
+  {
     role:    'Web Development Intern',
     company: 'Hindustan Aeronautics Limited',
     period:  'Jan 2026 – Apr 2026',
@@ -12,17 +35,6 @@ const experiences = [
       'Designed and implemented frontend interfaces including login systems and dashboard pages.',
       'Collaborated in a team environment to develop and enhance features, ensuring smooth functionality.',
       'Improved UI behaviour for a stable and user-friendly enterprise experience.',
-    ],
-  },
-  {
-    role:    'UI/UX Designer',
-    company: 'MINDORIGIN Technologies Private Limited',
-    period:  'Jun 2026',
-    type:    'Freelance',
-    points: [
-      'Designed 5 UI/UX screens for the dashboard and reports module of a fintech stock trading application, collaborating with a Lead UI/UX Designer.',
-      'Created data visualization components including pie charts, graphs, and tables to present financial data in a clear, user-friendly format.',
-      'Built high-fidelity screens in Figma, maintaining consistency with existing design system and UI component library.',
     ],
   },
 ]

@@ -31,7 +31,7 @@ export default function Home() {
 
       {/* Title */}
       <p className="font-body text-base md:text-lg text-[#1a1a2e]/50 font-light tracking-wider mt-6 animate-fade-up" style={{ animationDelay: '0.15s' }}>
-        UI/UX Designer &nbsp;·&nbsp; Frontend Developer
+        UI/UX Designer &nbsp;·&nbsp; Frontend Developer &nbsp;·&nbsp; Book Cover Designer
       </p>
 
       {/* Tagline */}
