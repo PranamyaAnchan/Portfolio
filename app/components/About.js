@@ -2,10 +2,10 @@
 
 export default function About() {
   const stats = [
-    { value: "4+", label: "Projects Built" },
-    { value: "1", label: "Internship" },
-    { value: "1", label: "Freelance Project" },
-    { value: "100+", label: "Screens Designed" },
+    { value: "13+", label: "Projects Delivered" },
+    { value: "6+", label: "Client Served" },
+    { value: "8+", label: "UI/UX Projects" },
+    { value: "3+", label: "Book Cover Designed" },
   ];
 
   return (
