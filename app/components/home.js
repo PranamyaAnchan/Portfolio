@@ -120,7 +120,7 @@ export default function Home() {
 
             {/* Right: portrait. It fills the column at its natural shape and
                 stands on the stats line below, so nothing floats in empty space. */}
-            <div className="relative w-full max-w-md md:max-w-none mx-auto md:mx-0 aspect-[4/5] md:aspect-auto md:self-stretch md:min-h-[420px]">
+            <div className="relative w-full max-w-md md:max-w-none mx-auto md:mx-0 aspect-[10/11] overflow-hidden md:aspect-auto md:overflow-visible md:self-stretch md:min-h-[420px]">
               {/* soft glow behind the figure */}
               <div className="absolute inset-x-[12%] bottom-0 h-[75%] rounded-full bg-[#b8aaff]/45 blur-3xl pointer-events-none" />
 
@@ -129,7 +129,7 @@ export default function Home() {
                 <img
                   src={PORTRAIT}
                   alt="K Pranamya Anchan"
-                  className="absolute inset-0 w-full h-full object-contain object-bottom drop-shadow-[0_20px_35px_rgba(75,47,196,0.25)]"
+                  className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[135%] max-w-none h-auto md:inset-0 md:translate-x-0 md:w-full md:h-full md:object-contain md:object-bottom drop-shadow-[0_20px_35px_rgba(75,47,196,0.25)]"
                   onError={() => setImgFailed(true)}
                 />
               ) : (
@@ -138,7 +138,7 @@ export default function Home() {
                 </div>
               )}
 
-              <span className="absolute z-10 left-[6%] md:left-[9%] top-[15%] bg-[#f3f0ff] text-[#1a1a2e] font-body text-xs px-4 py-2 rounded-full shadow-[0_10px_30px_rgba(26,26,46,0.15)]">
+              <span className="absolute z-10 left-[6%] md:left-[9%] top-[22%] md:top-[15%] bg-[#f3f0ff] text-[#1a1a2e] font-body text-xs px-4 py-2 rounded-full shadow-[0_10px_30px_rgba(26,26,46,0.15)]">
                 UI/UX designer
               </span>
               <span className="absolute z-10 right-0 md:-right-4 top-[42%] bg-[#1a1a2e] text-[#f3f0ff] font-body text-xs px-4 py-2 rounded-full shadow-[0_10px_30px_rgba(26,26,46,0.25)]">
