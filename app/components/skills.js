@@ -4,16 +4,19 @@ const skillGroups = [
   {
     category: 'Design',
     icon: 'ti-vector',
+    text: 'Wireframes to polished, high-fidelity screens, with prototypes and consistent component systems.',
     skills: ['Figma', 'Wireframing', 'Prototyping', 'UI Systems'],
   },
   {
     category: 'Frontend',
     icon: 'ti-code',
+    text: 'Responsive interfaces built with the tools I design in, so designs ship the way they were drawn.',
     skills: ['HTML & CSS', 'Tailwind CSS', 'JavaScript', 'React.js'],
   },
   {
     category: 'Backend & Database',
     icon: 'ti-database',
+    text: 'Enough backend to build and connect real data to the screens I design.',
     skills: ['SQLite', 'PL/SQL', 'Oracle DB', 'Python'],
   },
 ]
@@ -22,36 +25,29 @@ const tools = ['HTML', 'CSS', 'Tailwind', 'JavaScript', 'React.js', 'Python', 'F
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-10 px-6 md:px-16 max-w-6xl mx-auto">
-      <div className="flex items-center gap-4 mb-16 reveal">
-        <div className="section-rule" />
-        <span className="font-mono text-xs text-[#7c5cfa] tracking-[0.2em] uppercase">Skills</span>
-      </div>
-
-      <h2 className="font-display text-5xl md:text-6xl font-light text-[#1a1a2e] mb-16 reveal">
-        What I work<br /><span className="italic text-[#7c5cfa]">with.</span>
+    <section id="skills" className="py-14 md:py-20 px-6 md:px-10 max-w-7xl mx-auto">
+      <p className="font-body text-sm text-[#6b3ef0] mb-4 reveal">Expertise</p>
+      <h2 className="font-display text-5xl md:text-6xl font-light text-[#1a1a2e] mb-10 max-w-2xl leading-[1.05] reveal">
+        I&apos;m skilled in the tools that matter.
       </h2>
 
-      {/* Skill groups */}
-      <div className="grid md:grid-cols-3 gap-4 mb-20">
+      <div className="grid md:grid-cols-3 gap-4 mb-12">
         {skillGroups.map((group, gi) => (
           <div
-            key={gi}
-            className={`reveal reveal-delay-${gi + 1} bg-white border border-[#ede9ff] rounded-2xl p-6`}
+            key={group.category}
+            className={`reveal reveal-delay-${gi + 1} bg-[#f3f0ff] border border-[#cbc1f6] rounded-3xl p-8 card-lift`}
           >
-            {/* Card header */}
-            <div className="flex items-center gap-3 mb-5 pb-4 border-b border-[#ede9ff]">
-              <div className="w-8 h-8 rounded-lg bg-[#f5f3ff] flex items-center justify-center text-[#7c5cfa]">
-                <i className={`ti ${group.icon} text-base`} aria-hidden="true" />
-              </div>
-              <p className="font-body text-sm font-medium text-[#1a1a2e]">{group.category}</p>
+            <div className="w-11 h-11 rounded-2xl bg-[#7c5cfa] flex items-center justify-center text-white mb-6">
+              <i className={`ti ${group.icon} text-xl`} aria-hidden="true" />
             </div>
-
-            {/* Skill list */}
-            <ul className="space-y-3">
-              {group.skills.map((skill, si) => (
-                <li key={si} className="flex items-center gap-2.5 text-sm font-body text-[#1a1a2e]/70">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#7c5cfa] opacity-60 shrink-0" />
+            <h3 className="font-display text-3xl font-light text-[#1a1a2e] mb-3">{group.category}</h3>
+            <p className="font-body text-sm text-[#1a1a2e]/60 leading-relaxed mb-6">{group.text}</p>
+            <ul className="flex flex-wrap gap-2">
+              {group.skills.map((skill) => (
+                <li
+                  key={skill}
+                  className="font-body text-xs px-3 py-1.5 rounded-full bg-[#e2dbfc] text-[#1a1a2e]/80"
+                >
                   {skill}
                 </li>
               ))}
@@ -60,14 +56,13 @@ export default function Skills() {
         ))}
       </div>
 
-      {/* Tool chips */}
-      <div className="reveal reveal-delay-3">
-        <p className="font-mono text-xs text-[#1a1a2e]/30 tracking-widest uppercase mb-6">Tech Stack</p>
+      <div className="reveal">
+        <p className="font-body text-sm text-[#1a1a2e]/55 mb-5">Tech stack</p>
         <div className="flex flex-wrap gap-2.5">
           {tools.map((tool) => (
             <span
               key={tool}
-              className="font-body text-sm px-4 py-2 rounded-full border border-[#ede9ff] bg-white text-[#1a1a2e]/70 hover:bg-[#ede9ff] hover:text-[#6b3ef0] transition-all duration-200 cursor-default"
+              className="font-body text-sm px-4 py-2 rounded-full border border-[#1a1a2e]/20 text-[#1a1a2e]/80 hover:bg-[#1a1a2e] hover:text-[#f3f0ff] transition-colors duration-200 cursor-default"
             >
               {tool}
             </span>

@@ -34,58 +34,41 @@ const certs = [
 
 export default function Education() {
   return (
-    <section id="education" className="py-10 px-6 md:px-16 max-w-6xl mx-auto">
-      <div className="flex items-center gap-4 mb-16 reveal">
-        <div className="section-rule" />
-        <span className="font-mono text-xs text-[#7c5cfa] tracking-[0.2em] uppercase">
-          Education
-        </span>
-      </div>
-
-      <h2 className="font-display text-5xl md:text-6xl font-light text-[#1a1a2e] mb-16 reveal">
-        Where I<br />
-        <span className="italic text-[#7c5cfa]">learned.</span>
+    <section id="education" className="py-14 md:py-20 px-6 md:px-10 max-w-7xl mx-auto">
+      <p className="font-body text-sm text-[#6b3ef0] mb-4 reveal">Education</p>
+      <h2 className="font-display text-5xl md:text-6xl font-light text-[#1a1a2e] mb-10 leading-[1.05] reveal">
+        Where I learned
       </h2>
 
       <div className="grid md:grid-cols-2 gap-10">
         {/* Timeline */}
-        <div className="space-y-0 relative">
-          {/* Vertical line */}
-          <div className="absolute left-3 top-4 bottom-4 w-px bg-[#ede9ff]" />
+        <div className="relative">
+          <div className="absolute left-3 top-4 bottom-4 w-px bg-[#7c5cfa]/35" />
 
           {education.map((ed, i) => (
             <div
               key={i}
               className={`reveal reveal-delay-${i + 1} relative pl-10 pb-10 last:pb-0`}
             >
-              {/* Dot */}
-              <div className="absolute left-0 top-1 w-6 h-6 rounded-full border-2 border-[#7c5cfa] bg-[#fafaf8] flex items-center justify-center">
+              <div className="absolute left-0 top-1 w-6 h-6 rounded-full border-2 border-[#7c5cfa] bg-[#e2dbfc] flex items-center justify-center">
                 <div className="w-2 h-2 rounded-full bg-[#7c5cfa]" />
               </div>
 
-              <span className="font-mono text-xs text-[#1a1a2e]/30 tracking-widest">
-                {ed.period}
-              </span>
+              <span className="font-body text-xs text-[#1a1a2e]/55">{ed.period}</span>
               <h3 className="font-display text-2xl font-light text-[#1a1a2e] mt-1 leading-tight">
                 {ed.degree}
               </h3>
-              <p className="font-body text-sm text-[#7c5cfa] mt-1">
-                {ed.school}
-              </p>
-              <div className="flex items-center gap-3 mt-2">
-                <span className="font-mono text-xs bg-[#ede9ff] text-[#6b3ef0] px-3 py-1 rounded-full">
-                  {ed.grade}
-                </span>
-              </div>
+              <p className="font-body text-sm text-[#6b3ef0] mt-1">{ed.school}</p>
+              <span className="inline-block font-body text-xs bg-[#1a1a2e] text-[#f3f0ff] px-3 py-1 rounded-full mt-3">
+                {ed.grade}
+              </span>
             </div>
           ))}
         </div>
 
         {/* Certificates */}
         <div className="reveal reveal-delay-2">
-          <p className="font-mono text-xs text-[#1a1a2e]/40 tracking-widest uppercase mb-6">
-            Certificates
-          </p>
+          <p className="font-body text-sm text-[#1a1a2e]/55 mb-6">Certificates</p>
           <div className="space-y-4">
             {certs.map((c, i) => (
               <a
@@ -93,12 +76,12 @@ export default function Education() {
                 href={c.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between bg-white border border-[#ede9ff] rounded-2xl px-6 py-5 card-lift group"
+                className="flex items-center justify-between bg-[#f3f0ff] border border-[#cbc1f6] rounded-2xl px-6 py-5 card-lift group"
               >
                 <div className="flex items-center gap-3">
-                  <div className="w-8 h-8 rounded-full bg-[#ede9ff] flex items-center justify-center">
+                  <div className="w-8 h-8 rounded-full bg-[#7c5cfa] flex items-center justify-center">
                     <svg
-                      className="text-[#7c5cfa]"
+                      className="text-white"
                       width="14"
                       height="14"
                       viewBox="0 0 24 24"
@@ -110,9 +93,7 @@ export default function Education() {
                       <polyline points="22 4 12 14.01 9 11.01" />
                     </svg>
                   </div>
-                  <span className="font-body text-sm text-[#1a1a2e]/80">
-                    {c.name}
-                  </span>
+                  <span className="font-body text-sm text-[#1a1a2e]/85">{c.name}</span>
                 </div>
                 <svg
                   className="text-[#7c5cfa] opacity-0 group-hover:opacity-100 transition-opacity"

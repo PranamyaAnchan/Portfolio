@@ -1,37 +1,49 @@
+
 'use client'
+
 import { useEffect } from 'react'
 
 export default function ScrollReveal() {
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
+    const revealObserver = new IntersectionObserver(
+      (entries, observer) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add('visible')
+            observer.unobserve(entry.target)
           }
         })
       },
-      { threshold: 0.1 }
+      {
+        threshold: 0.1,
+        rootMargin: '0px 0px 40px 0px',
+      }
     )
 
-    const targets = document.querySelectorAll('.reveal')
-    targets.forEach((el) => observer.observe(el))
+    document.querySelectorAll('.reveal').forEach((element) => {
+      revealObserver.observe(element)
+    })
 
-    // Skill bars
     const barObserver = new IntersectionObserver(
-      (entries) => {
+      (entries, observer) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add('animated')
+            observer.unobserve(entry.target)
           }
         })
       },
-      { threshold: 0.3 }
+      {
+        threshold: 0.3,
+      }
     )
-    document.querySelectorAll('.skill-bar-fill').forEach((el) => barObserver.observe(el))
+
+    document.querySelectorAll('.skill-bar-fill').forEach((element) => {
+      barObserver.observe(element)
+    })
 
     return () => {
-      observer.disconnect()
+      revealObserver.disconnect()
       barObserver.disconnect()
     }
   }, [])

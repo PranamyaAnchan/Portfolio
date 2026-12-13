@@ -1,4 +1,6 @@
 import Link from "next/link";
+import Navbar from "../../components/Navbar";
+import Footer from "../../components/Footer";
 
 const painPoints = [
   "Don't know which bus to board or which route it takes",
@@ -91,114 +93,101 @@ export const metadata = {
 
 export default function KudlaCaseStudy() {
   return (
-    <main className="min-h-screen bg-[#fafaf8]">
+    <>
+    <Navbar />
+    <main className="min-h-screen">
       {/* Hero */}
-      <div className="bg-[#1a1a2e] px-6 md:px-16 pt-24 pb-20 relative overflow-hidden">
-        <div
-          className="absolute -top-20 -right-20 w-96 h-96 rounded-full opacity-20 pointer-events-none"
-          style={{
-            background: "radial-gradient(circle, #7c5cfa, transparent)",
-          }}
-        />
+      <div className="px-6 md:px-10 pt-20 max-w-7xl mx-auto">
+        <div className="relative overflow-hidden bg-[#1a1a2e] rounded-[2rem] px-8 md:px-12 py-10 md:py-14">
+          <div
+            className="absolute -top-24 -right-20 w-96 h-96 rounded-full opacity-25 pointer-events-none"
+            style={{
+              background: "radial-gradient(circle, #7c5cfa, transparent)",
+            }}
+          />
 
-        <div className="max-w-4xl mx-auto relative z-10">
-          <div className="flex flex-col items-start gap-6 mb-12">
-            <Link
-              href="/#casestudy"
-              className="inline-flex items-center gap-2 font-body text-sm text-white/40 hover:text-[#b8aaff] transition-colors"
-            >
-              <svg
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
+          <div className="relative z-10 grid md:grid-cols-[1.25fr_1fr] gap-10 md:gap-14 items-center">
+            {/* Title */}
+            <div>
+              <span className="inline-block font-body text-xs text-[#b8aaff] bg-white/10 px-3 py-1 rounded-full mb-6">
+                Case study
+              </span>
+
+              <h1 className="font-display text-6xl md:text-8xl font-light text-white leading-[0.95] mb-6">
+                Namma
+                <br />
+                <span className="text-[#b8aaff]">Kudla</span>
+              </h1>
+              <p className="font-body text-base text-white/60 max-w-xl leading-relaxed mb-8">
+                Designing a travel companion for Mangalore that makes local bus
+                navigation intuitive for tourists and daily commuters alike.
+              </p>
+
+              <a
+                href="https://www.figma.com/proto/ndOXsD0DgwaGzAKpgVTeX4/Namma-Kudla?node-id=0-1&t=v8y5imqdor3NuSIT-1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 font-body text-sm px-6 py-3 bg-[#7c5cfa] text-white rounded-full hover:bg-[#6b3ef0] transition-colors"
               >
-                <path d="M19 12H5M12 19l-7-7 7-7" />
-              </svg>
-              Back to Portfolio
-            </Link>
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <polygon points="10 8 16 12 10 16 10 8" />
+                </svg>
+                View prototype
+              </a>
+            </div>
 
-            <span className="inline-block font-mono text-xs text-[#b8aaff] bg-white/10 px-3 py-1 rounded-full tracking-widest uppercase">
-              Case Study · UI/UX Design · Ongoing
-            </span>
-          </div>
-
-          <h1 className="font-display text-6xl md:text-8xl font-light text-white leading-[0.95] mb-6">
-            Namma
-            <br />
-            <span className="italic text-[#b8aaff]">Kudla</span>
-          </h1>
-          <p className="font-body text-base text-white/50 max-w-xl leading-relaxed mb-10">
-            Designing a travel companion for Mangalore that makes local bus
-            navigation intuitive for tourists and daily commuters alike.
-          </p>
-
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            {[
-              { label: "Role", value: "UI/UX Designer" },
-              { label: "Tools", value: "Google Forms · Figma" },
-              { label: "Timeline", value: "Ongoing" },
-              { label: "Platform", value: "Mobile App" },
-            ].map((m, i) => (
-              <div
-                key={i}
-                className="bg-white/5 rounded-2xl p-4 border border-white/10"
-              >
-                <p className="font-mono text-xs text-white/30 tracking-widest uppercase mb-1">
-                  {m.label}
-                </p>
-                <p className="font-body text-sm text-white/80">{m.value}</p>
-              </div>
-            ))}
-          </div>
-
-          <div className="flex gap-3 mt-10">
-            <a
-              href="https://www.figma.com/proto/ndOXsD0DgwaGzAKpgVTeX4/Namma-Kudla?node-id=0-1&t=v8y5imqdor3NuSIT-1"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 font-body text-sm px-6 py-3 bg-[#7c5cfa] text-white rounded-full hover:bg-[#6b3ef0] transition-colors"
-            >
-              <svg
-                width="14"
-                height="14"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.5"
-              >
-                <circle cx="12" cy="12" r="10" />
-                <polygon points="10 8 16 12 10 16 10 8" />
-              </svg>
-              View Prototype
-            </a>
+            {/* Project details: sits beside the title so there is no empty space */}
+            <div className="grid grid-cols-2 gap-4">
+              {[
+                { label: "Role", value: "UI/UX Designer" },
+                { label: "Tools", value: "Google Forms · Figma" },
+                { label: "Timeline", value: "Ongoing" },
+                { label: "Platform", value: "Mobile App" },
+              ].map((m, i) => (
+                <div
+                  key={i}
+                  className="bg-white/5 rounded-2xl p-5 border border-white/10"
+                >
+                  <p className="font-body text-xs text-white/45 mb-1">
+                    {m.label}
+                  </p>
+                  <p className="font-body text-sm text-white/85">{m.value}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </div>
 
       {/* Body */}
-      <div className="max-w-4xl mx-auto px-6 md:px-16 py-20 space-y-20">
+      <div className="max-w-7xl mx-auto px-6 md:px-10 py-10 space-y-12">
 
         {/* 01 — Problem */}
         <section>
           <div className="flex items-center gap-4 mb-8">
-            <div className="w-8 h-8 rounded-full bg-[#ede9ff] flex items-center justify-center font-mono text-xs text-[#7c5cfa]">
+            <div className="w-8 h-8 rounded-full bg-[#7c5cfa] flex items-center justify-center font-mono text-xs text-white">
               01
             </div>
-            <p className="font-mono text-xs text-[#7c5cfa] tracking-widest uppercase">
+            <p className="font-body text-sm text-[#6b3ef0]">
               The Problem
             </p>
           </div>
           <h2 className="font-display text-4xl md:text-5xl font-light text-[#1a1a2e] mb-6">
             Getting around Mangalore
             <br />
-            <span className="italic text-[#7c5cfa]">
+            <span className="text-[#7c5cfa]">
               shouldn't be a mystery.
             </span>
           </h2>
-          <p className="font-body text-base text-[#1a1a2e]/65 leading-relaxed mb-6">
+          <p className="font-body text-base text-[#1a1a2e]/75 leading-relaxed mb-6">
             Mangalore is a vibrant coastal city with a dense, multi-operator
             bus network — yet locals and visitors alike struggle to navigate
             it. No single app unifies bus routes, fares, and point-of-interest
@@ -206,7 +195,7 @@ export default function KudlaCaseStudy() {
             word-of-mouth, and generic navigation tools that don't account for
             local routes.
           </p>
-          <p className="font-body text-base text-[#1a1a2e]/65 leading-relaxed mb-10">
+          <p className="font-body text-base text-[#1a1a2e]/75 leading-relaxed mb-10">
             Namma Kudla was conceived to close that gap: a single, clean app
             built specifically for this region. My role was to validate the
             problem space, understand user needs through a structured survey,
@@ -231,12 +220,12 @@ export default function KudlaCaseStudy() {
                 desc: "Accommodation options scattered across multiple platforms with no local context.",
               },
             ].map((p, i) => (
-              <div key={i} className="bg-[#ede9ff] rounded-2xl p-6">
+              <div key={i} className="bg-[#f3f0ff] border border-[#cbc1f6] rounded-2xl p-6">
                 <span className="text-2xl mb-3 block">{p.icon}</span>
                 <p className="font-body text-sm font-medium text-[#1a1a2e] mb-2">
                   {p.title}
                 </p>
-                <p className="font-body text-xs text-[#1a1a2e]/60 leading-relaxed">
+                <p className="font-body text-xs text-[#1a1a2e]/70 leading-relaxed">
                   {p.desc}
                 </p>
               </div>
@@ -247,19 +236,19 @@ export default function KudlaCaseStudy() {
         {/* 02 — Research */}
         <section>
           <div className="flex items-center gap-4 mb-8">
-            <div className="w-8 h-8 rounded-full bg-[#ede9ff] flex items-center justify-center font-mono text-xs text-[#7c5cfa]">
+            <div className="w-8 h-8 rounded-full bg-[#7c5cfa] flex items-center justify-center font-mono text-xs text-white">
               02
             </div>
-            <p className="font-mono text-xs text-[#7c5cfa] tracking-widest uppercase">
+            <p className="font-body text-sm text-[#6b3ef0]">
               Research & Discovery
             </p>
           </div>
           <h2 className="font-display text-4xl md:text-5xl font-light text-[#1a1a2e] mb-6">
             Understanding who
             <br />
-            <span className="italic text-[#7c5cfa]">actually uses this.</span>
+            <span className="text-[#7c5cfa]">actually uses this.</span>
           </h2>
-          <p className="font-body text-base text-[#1a1a2e]/65 leading-relaxed mb-8">
+          <p className="font-body text-base text-[#1a1a2e]/75 leading-relaxed mb-8">
             I ran a structured survey across students, working professionals,
             and local residents of different age groups. The findings were
             consistent — people aren't lost because they don't know the city;
@@ -268,7 +257,7 @@ export default function KudlaCaseStudy() {
           </p>
 
           {/* Stat pills */}
-          <div className="grid grid-cols-2 gap-3 mb-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
             {[
               { num: "71%", label: "struggle with bus routes" },
               { num: "86%", label: "want routes as top feature" },
@@ -277,12 +266,12 @@ export default function KudlaCaseStudy() {
             ].map((s) => (
               <div
                 key={s.num}
-                className="bg-white border border-[#ede9ff] rounded-2xl p-4 md:p-5 text-center"
+                className="bg-[#f3f0ff] border border-[#cbc1f6] rounded-2xl p-4 md:p-5 text-center"
               >
                 <p className="font-display text-2xl md:text-3xl font-light text-[#7c5cfa]">
                   {s.num}
                 </p>
-                <p className="font-body text-xs text-[#1a1a2e]/50 mt-1 leading-snug">
+                <p className="font-body text-xs text-[#1a1a2e]/60 mt-1 leading-snug">
                   {s.label}
                 </p>
               </div>
@@ -293,13 +282,13 @@ export default function KudlaCaseStudy() {
           <p className="font-body text-sm font-medium text-[#1a1a2e] mb-3">
             Top pain points
           </p>
-          <ul className="space-y-0 divide-y divide-[#ede9ff] border border-[#ede9ff] rounded-2xl overflow-hidden mb-8">
+          <ul className="space-y-0 divide-y divide-[#cbc1f6] border border-[#cbc1f6] rounded-2xl overflow-hidden mb-8">
             {painPoints.map((p, i) => (
-              <li key={i} className="flex items-start gap-3 px-5 py-3.5 bg-white">
-                <span className="font-mono text-[#b8aaff] text-xs mt-0.5 shrink-0">
+              <li key={i} className="flex items-start gap-3 px-5 py-3.5 bg-[#f3f0ff]">
+                <span className="font-mono text-[#6b3ef0] text-xs mt-0.5 shrink-0">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <span className="font-body text-[#1a1a2e]/65 text-xs md:text-sm leading-snug">
+                <span className="font-body text-[#1a1a2e]/75 text-xs md:text-sm leading-snug">
                   {p}
                 </span>
               </li>
@@ -313,16 +302,16 @@ export default function KudlaCaseStudy() {
           <div className="space-y-3 mb-8">
             {features.map((f) => (
               <div key={f.label} className="flex items-center gap-3">
-                <span className="font-body text-[#1a1a2e]/65 text-xs md:text-sm w-36 shrink-0">
+                <span className="font-body text-[#1a1a2e]/75 text-xs md:text-sm w-36 shrink-0">
                   {f.label}
                 </span>
-                <div className="flex-1 h-1.5 bg-[#ede9ff] rounded-full overflow-hidden">
+                <div className="flex-1 h-1.5 bg-[#cbc1f6] rounded-full overflow-hidden">
                   <div
                     className="h-full bg-[#7c5cfa] rounded-full"
                     style={{ width: `${f.pct}%` }}
                   />
                 </div>
-                <span className="font-mono text-[#b8aaff] text-xs w-8 text-right">
+                <span className="font-mono text-[#6b3ef0] text-xs w-8 text-right">
                   {f.pct}%
                 </span>
               </div>
@@ -345,9 +334,9 @@ export default function KudlaCaseStudy() {
             ].map((q, i) => (
               <div
                 key={i}
-                className="bg-white border border-[#ede9ff] rounded-2xl p-7"
+                className="bg-[#f3f0ff] border border-[#cbc1f6] rounded-2xl p-7"
               >
-                <p className="font-mono text-xs text-[#7c5cfa] tracking-widest uppercase mb-3">
+                <p className="font-body text-sm text-[#6b3ef0] mb-3">
                   {q.attr}
                 </p>
                 <p className="font-display italic text-xl text-[#1a1a2e]/70 leading-snug">
@@ -361,19 +350,19 @@ export default function KudlaCaseStudy() {
         {/* 03 — User Understanding */}
         <section>
           <div className="flex items-center gap-4 mb-8">
-            <div className="w-8 h-8 rounded-full bg-[#ede9ff] flex items-center justify-center font-mono text-xs text-[#7c5cfa]">
+            <div className="w-8 h-8 rounded-full bg-[#7c5cfa] flex items-center justify-center font-mono text-xs text-white">
               03
             </div>
-            <p className="font-mono text-xs text-[#7c5cfa] tracking-widest uppercase">
+            <p className="font-body text-sm text-[#6b3ef0]">
               User Understanding
             </p>
           </div>
           <h2 className="font-display text-4xl md:text-5xl font-light text-[#1a1a2e] mb-6">
             Understanding who
             <br />
-            <span className="italic text-[#7c5cfa]">we're designing for.</span>
+            <span className="text-[#7c5cfa]">we're designing for.</span>
           </h2>
-          <p className="font-body text-base text-[#1a1a2e]/65 leading-relaxed mb-8">
+          <p className="font-body text-base text-[#1a1a2e]/75 leading-relaxed mb-8">
             Four distinct user archetypes emerged from the research, each with a
             different relationship to the city and its transit system. Despite
             their differences, all archetypes converge on the same primary need:
@@ -384,18 +373,18 @@ export default function KudlaCaseStudy() {
             {personas.map((p) => (
               <div
                 key={p.name}
-                className="bg-white border border-[#ede9ff] rounded-2xl p-6"
+                className="bg-[#f3f0ff] border border-[#cbc1f6] rounded-2xl p-6"
               >
-                <div className="w-9 h-9 rounded-full bg-[#ede9ff] flex items-center justify-center font-mono text-sm text-[#7c5cfa] font-medium mb-4">
+                <div className="w-9 h-9 rounded-full bg-[#7c5cfa] flex items-center justify-center font-mono text-sm text-white font-medium mb-4">
                   {p.initial}
                 </div>
                 <p className="font-body text-sm font-medium text-[#1a1a2e] mb-0.5">
                   {p.name}
                 </p>
-                <p className="font-mono text-xs text-[#b8aaff] tracking-wide mb-3">
+                <p className="font-body text-xs text-[#6b3ef0] mb-3">
                   {p.role}
                 </p>
-                <p className="font-body text-xs md:text-sm text-[#1a1a2e]/60 leading-relaxed">
+                <p className="font-body text-xs md:text-sm text-[#1a1a2e]/70 leading-relaxed">
                   {p.need}
                 </p>
               </div>
@@ -406,19 +395,19 @@ export default function KudlaCaseStudy() {
         {/* 04 — Design Process */}
         <section>
           <div className="flex items-center gap-4 mb-8">
-            <div className="w-8 h-8 rounded-full bg-[#ede9ff] flex items-center justify-center font-mono text-xs text-[#7c5cfa]">
+            <div className="w-8 h-8 rounded-full bg-[#7c5cfa] flex items-center justify-center font-mono text-xs text-white">
               04
             </div>
-            <p className="font-mono text-xs text-[#7c5cfa] tracking-widest uppercase">
+            <p className="font-body text-sm text-[#6b3ef0]">
               Design Decisions
             </p>
           </div>
           <h2 className="font-display text-4xl md:text-5xl font-light text-[#1a1a2e] mb-6">
             Making it feel
             <br />
-            <span className="italic text-[#7c5cfa]">effortlessly local.</span>
+            <span className="text-[#7c5cfa]">effortlessly local.</span>
           </h2>
-          <p className="font-body text-base text-[#1a1a2e]/65 leading-relaxed mb-8">
+          <p className="font-body text-base text-[#1a1a2e]/75 leading-relaxed mb-8">
             With research pointing clearly to bus routes as the core problem,
             the design process focused on reducing friction from "I want to go
             somewhere" to "here's exactly which bus to take." The secondary
@@ -426,17 +415,17 @@ export default function KudlaCaseStudy() {
             discovery, not navigation, keeping the mental model simple.
           </p>
 
-          <div className="space-y-0 divide-y divide-[#ede9ff] border border-[#ede9ff] rounded-2xl overflow-hidden">
+          <div className="space-y-0 divide-y divide-[#cbc1f6] border border-[#cbc1f6] rounded-2xl overflow-hidden">
             {processSteps.map((s) => (
-              <div key={s.index} className="flex gap-5 px-6 py-5 bg-white">
-                <span className="font-mono text-[#b8aaff] text-xs shrink-0 pt-0.5">
+              <div key={s.index} className="flex gap-5 px-6 py-5 bg-[#f3f0ff]">
+                <span className="font-mono text-[#6b3ef0] text-xs shrink-0 pt-0.5">
                   {s.index}
                 </span>
                 <div>
                   <p className="font-body text-sm font-medium text-[#1a1a2e] mb-1.5">
                     {s.title}
                   </p>
-                  <p className="font-body text-xs md:text-sm text-[#1a1a2e]/60 leading-relaxed">
+                  <p className="font-body text-xs md:text-sm text-[#1a1a2e]/70 leading-relaxed">
                     {s.desc}
                   </p>
                 </div>
@@ -448,19 +437,19 @@ export default function KudlaCaseStudy() {
         {/* 05 — Impact */}
         <section>
           <div className="flex items-center gap-4 mb-8">
-            <div className="w-8 h-8 rounded-full bg-[#ede9ff] flex items-center justify-center font-mono text-xs text-[#7c5cfa]">
+            <div className="w-8 h-8 rounded-full bg-[#7c5cfa] flex items-center justify-center font-mono text-xs text-white">
               05
             </div>
-            <p className="font-mono text-xs text-[#7c5cfa] tracking-widest uppercase">
+            <p className="font-body text-sm text-[#6b3ef0]">
               Current Status & Outcomes
             </p>
           </div>
           <h2 className="font-display text-4xl md:text-5xl font-light text-[#1a1a2e] mb-6">
             Still evolving,
             <br />
-            <span className="italic text-[#7c5cfa]">always improving.</span>
+            <span className="text-[#7c5cfa]">always improving.</span>
           </h2>
-          <p className="font-body text-base text-[#1a1a2e]/65 leading-relaxed mb-8">
+          <p className="font-body text-base text-[#1a1a2e]/75 leading-relaxed mb-8">
             The survey itself generated early traction — a majority of
             participants volunteered their emails to test the prototype,
             representing genuine interest before a single screen was built.
@@ -471,7 +460,7 @@ export default function KudlaCaseStudy() {
             KSRTC data integration.
           </p>
 
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
             {[
               {
                 num: "57%",
@@ -492,12 +481,12 @@ export default function KudlaCaseStudy() {
             ].map((item) => (
               <div
                 key={item.num}
-                className="bg-white border border-[#ede9ff] rounded-2xl p-5"
+                className="bg-[#f3f0ff] border border-[#cbc1f6] rounded-2xl p-5"
               >
                 <p className="font-display text-3xl md:text-4xl font-light text-[#7c5cfa] mb-2">
                   {item.num}
                 </p>
-                <p className="font-body text-xs md:text-sm text-[#1a1a2e]/60 leading-snug">
+                <p className="font-body text-xs md:text-sm text-[#1a1a2e]/70 leading-snug">
                   {item.desc}
                 </p>
               </div>
@@ -508,28 +497,28 @@ export default function KudlaCaseStudy() {
         {/* 06 — Learnings */}
         <section>
           <div className="flex items-center gap-4 mb-8">
-            <div className="w-8 h-8 rounded-full bg-[#ede9ff] flex items-center justify-center font-mono text-xs text-[#7c5cfa]">
+            <div className="w-8 h-8 rounded-full bg-[#7c5cfa] flex items-center justify-center font-mono text-xs text-white">
               06
             </div>
-            <p className="font-mono text-xs text-[#7c5cfa] tracking-widest uppercase">
+            <p className="font-body text-sm text-[#6b3ef0]">
               Learnings
             </p>
           </div>
           <h2 className="font-display text-4xl md:text-5xl font-light text-[#1a1a2e] mb-6">
             What I
             <br />
-            <span className="italic text-[#7c5cfa]">took away.</span>
+            <span className="text-[#7c5cfa]">took away.</span>
           </h2>
 
-          <div className="space-y-0 divide-y divide-[#ede9ff] border border-[#ede9ff] rounded-2xl overflow-hidden">
+          <div className="space-y-0 divide-y divide-[#cbc1f6] border border-[#cbc1f6] rounded-2xl overflow-hidden">
             {learnings.map((l) => (
-              <div key={l.title} className="flex gap-5 px-6 py-5 bg-white">
+              <div key={l.title} className="flex gap-5 px-6 py-5 bg-[#f3f0ff]">
                 <div className="w-1 rounded-full bg-gradient-to-b from-[#7c5cfa] to-[#b8aaff] flex-shrink-0" />
                 <div>
                   <p className="font-body text-sm font-medium text-[#1a1a2e] mb-1.5">
                     {l.title}
                   </p>
-                  <p className="font-body text-xs md:text-sm text-[#1a1a2e]/60 leading-relaxed">
+                  <p className="font-body text-xs md:text-sm text-[#1a1a2e]/70 leading-relaxed">
                     {l.body}
                   </p>
                 </div>
@@ -542,59 +531,43 @@ export default function KudlaCaseStudy() {
         <div className="bg-[#1a1a2e] rounded-3xl p-8 flex flex-wrap gap-4 items-center justify-between">
           <div>
             <p className="font-display text-2xl font-light text-white mb-1">
-              Want to see the prototype?
+              Want to see more?
             </p>
-            <p className="font-body text-sm text-white/40">
-              Interact with the live Figma prototype.
+            <p className="font-body text-sm text-white/50">
+              Interact with the live prototype or read the project overview.
             </p>
           </div>
-          <a
-            href="https://www.figma.com/proto/ndOXsD0DgwaGzAKpgVTeX4/Namma-Kudla?node-id=0-1&t=v8y5imqdor3NuSIT-1"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 font-body text-sm px-6 py-3 bg-[#7c5cfa] text-white rounded-full hover:bg-[#6b3ef0] transition-colors"
-          >
-            <svg
-              width="14"
-              height="14"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2.5"
+          <div className="flex flex-wrap gap-3">
+            <a
+              href="https://www.figma.com/proto/ndOXsD0DgwaGzAKpgVTeX4/Namma-Kudla?node-id=0-1&t=v8y5imqdor3NuSIT-1"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 font-body text-sm px-6 py-3 bg-[#7c5cfa] text-white rounded-full hover:bg-[#6b3ef0] transition-colors"
             >
-              <circle cx="12" cy="12" r="10" />
-              <polygon points="10 8 16 12 10 16 10 8" />
-            </svg>
-            Open Prototype
-          </a>
-        </div>
-
-        {/* Back */}
-        <div className="pt-4 border-t border-[#ede9ff] flex justify-between items-center">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-2 font-body text-sm text-[#1a1a2e]/50 hover:text-[#7c5cfa] transition-colors"
-          >
-            <svg
-              width="16"
-              height="16"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.5"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <polygon points="10 8 16 12 10 16 10 8" />
+              </svg>
+              Open prototype
+            </a>
+            <Link
+              href="/project/kudla"
+              className="inline-flex items-center gap-2 font-body text-sm px-6 py-3 border border-white/25 text-white/85 rounded-full hover:bg-white/10 transition-colors"
             >
-              <path d="M19 12H5M12 19l-7-7 7-7" />
-            </svg>
-            Back to Portfolio
-          </Link>
-          <Link
-            href="/project/kudla"
-            className="font-body text-sm text-[#7c5cfa] hover:opacity-70 transition-opacity"
-          >
-            Project Overview →
-          </Link>
+              Project overview →
+            </Link>
+          </div>
         </div>
       </div>
     </main>
+    <Footer />
+    </>
   );
 }
